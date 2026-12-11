@@ -28,7 +28,7 @@ You don't have to be an illustrator to be part of this. There are many roles, in
 - **Event organizing**: help plan the gallery show in Rochester
 - **Manufacturing**: help figure out how the deck gets printed and made
 - **Project leads**: help coordinate the people and pieces of the project
-- **Writing**: help write the words that go with the cards, the show and the project
+- **Writing**
 
 ## Timeline
 
