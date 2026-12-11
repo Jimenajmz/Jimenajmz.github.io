@@ -17,6 +17,8 @@ The goal is to bring together as many artists from our community as possible to 
 
 Two cards I made, to give you an idea of what a finished card can look like.
 
+**Any medium works.** Your card could be photography, fiber art, illustration, painting, ceramics, or something else entirely. Every card needs the same aspect ratio and margins so the deck fits together, but the font and the art on your card are up to you.
+
 ## Ways to get involved
 
 You don't have to be an illustrator to be part of this. There are many roles, including:
