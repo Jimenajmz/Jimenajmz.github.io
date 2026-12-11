@@ -17,7 +17,7 @@ description: "Jimena Jiménez's website: art, photography, recipes, writing and 
     </figure>
 </section>
 
-<div class="section-title"><h2>Find your way</h2><span class="meta">seven sections</span></div>
+<div class="section-title"><h2>Find your way</h2><span class="meta">eight sections</span></div>
 <nav class="map" aria-label="Sections">
     {% set a = collections.art | first %}
     <a href="/art/">{% if a %}<img src="{{ a | thumb }}" alt="">{% else %}<span class="blank">art</span>{% endif %}<span><h3>Art</h3><p>Illustration, printmaking, crochet. Newest first, filter by medium or year.</p></span></a>
@@ -29,6 +29,7 @@ description: "Jimena Jiménez's website: art, photography, recipes, writing and 
     <a href="/blog/"><span class="blank blank-repeat" aria-hidden="true">{% for r in range(0, 6) %}<span class="blank-row">blog blog blog blog</span>{% endfor %}</span><span><h3>Blog</h3><p>Notes and longer thoughts, newest first.</p></span></a>
     {% set pj = collections.projects | first %}
     <a href="/projects/">{% if pj and pj.data.photos %}<img src="{{ pj.data.photos[0].src }}" alt="">{% else %}<span class="blank">work</span>{% endif %}<span><h3>Projects</h3><p>The makerspace, engineering, and Menez Made.</p></span></a>
+    <a href="/loteria/"><img src="/images/loteria-la-luna.jpg" alt="" style="object-position: 50% 45%"><span><h3>Lotería</h3><p>A community Lotería deck for 2027. Artists wanted!</p></span></a>
 </nav>
 
 {% if collections.art.length or collections.photography.length %}

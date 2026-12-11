@@ -12,6 +12,7 @@ This is Jimena's personal site, built to her requirements brief (October 2026): 
 | About me | `about.md` | Text on the left, a `photos` list on the right, one at a time |
 | Recipes | `recipes/*.md` | `category` (Appetizers, Breakfast, Entrees, Desserts), `prep`, `total`, `difficulty`, `rating` 1 to 5, optional `images`; then Ingredients and Steps |
 | Blog | `blog/YYYY-MM-DD-title.md` | The date in the file name is the post date. Newest first |
+| Lotería project | `loteria.md` | The community Lotería deck call for artists (its own menu tab). Example cards also live in Art with the `lotería` tag |
 | Projects | `projects/*.md` | `order`, `summary`, optional `links` and `photos`, then the story |
 | Pictures and videos | `images/` (and `videos/` if used) | Keep pictures under 1 MB; long videos belong on YouTube, embedded with `youtube: VIDEOID` |
 | Starting points | `templates/` | Copy one into the right folder and fill it in |

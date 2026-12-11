@@ -168,6 +168,11 @@ main { padding: 36px 0 56px; }
 .reading .body { font-family: var(--read); font-size: 18px; line-height: 1.7; }
 .reading .body h2 { margin-top: 30px; }
 .reading .body img { border: 1.5px solid var(--ink); margin: 18px 0; }
+/* Two cards side by side, e.g. the Lotería examples */
+.card-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 22px 0 6px; }
+.card-pair figure { margin: 0; }
+.card-pair img { display: block; width: 100%; height: auto; margin: 0; }
+.card-pair figcaption { font-family: var(--mono); font-size: 13px; color: var(--pencil); text-align: center; margin-top: 6px; }
 .list { list-style: none; padding: 0; margin: 0; max-width: 70ch; }
 .list li { padding: 18px 0; border-bottom: 1px solid var(--rule); }
 .list li:first-child { border-top: 1.5px solid var(--ink); }
